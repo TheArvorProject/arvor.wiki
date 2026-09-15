@@ -1,8 +1,6 @@
+**napt** (New Advanced Packaging Tool) was the default high-level package manager for Arvor Linux and Armvor Linux. Written in C++ and built upon the `libapt` library, it was designed to provide a simplified command syntax compared to its predecessor, `apt-nf-tree` and was replaced by Weld.
 
-
-**napt** (New Advanced Packaging Tool) is the default high-level package manager for Arvor Linux and Armvor Linux. Written in C++ and built upon the `libapt` library, it was designed to provide a simplified command syntax compared to its predecessor, `apt-nf-tree`. 
-
-Unlike other system utilities that share a unified codebase across both distributions, `napt` implements distinct operational behaviors depending on the target architecture, specifically tailoring its execution for `arm64` environments.
+Unlike other system utilities that share a unified codebase across both distributions, `napt` implemented distinct operational behaviors depending on the target architecture, specifically tailoring its execution for `arm64` environments.
 
 ### Architecture and Repository Management
 `napt` relies on a custom repository system configured via `/etc/napt/sources.list` and `/etc/napt/sources.list.d/`. It fetches custom repository metadata files (`repo-metadata`) to determine package availability, versions, and SHA256 checksums. 
@@ -19,7 +17,7 @@ To ensure system stability on mutable (non-immutable) systems, `napt` employs an
 5. **Repository Synchronization:** Operations that only involve syncing repository metadata (`napt sync`) bypass the snapshot testing mechanism entirely.
 
 ### Security Features
-`napt` implements strict security protocols during its sandbox verification phase using Linux SECCOMP (Secure Computing Mode) and Berkeley Packet Filter (BPF).
+`napt` implemented strict security protocols during its sandbox verification phase using Linux SECCOMP (Secure Computing Mode) and Berkeley Packet Filter (BPF).
 
 Before executing a transaction inside the chroot, `napt` applies a SECCOMP filter that blocks dangerous system calls that could allow sandbox escape or kernel compromise. Blocked syscalls include `reboot`, `init_module`, `kexec_load`, `swapon`, `ptrace`, `bpf`, `pivot_root`, and `settimeofday`. If a process inside the sandbox attempts to execute one of these calls, the kernel denies it with an `EPERM` (Operation not permitted) error. This feature can be disabled by the user with the `--no-seccomp` flag.
 
