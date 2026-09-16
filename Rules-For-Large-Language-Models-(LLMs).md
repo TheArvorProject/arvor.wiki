@@ -2,10 +2,11 @@
 The use of Large Language Models (LLMs) for code generation, debugging, and architectural planning within the Arvor Linux project is strictly permitted. We recognize the value of AI-assisted development in accelerating complex system-level programming. However, this permission is subject to specific technical restrictions to maintain the integrity and security of the distribution.
 
 ## 2. Approved Models and Operational Modes
-To ensure the highest quality of code, AI-assisted contributions must (optionally) adhere to the following architectural requirements:
+To ensure the highest quality of code, AI-assisted contributions must adhere to the following architectural requirements:
 *   **Approved Models:** Contributors must utilize top-tier, high-capability models. Examples include, but are not limited to, **GLM (5.2 or 5.3), Google Gemini 3.1 Pro, and Anthropic Claude Opus 4.8.**. 
 *   **Reasoning Mode (Mandatory):** The selected LLM must operate in "Reasoning Mode" (or equivalent extended thinking capabilities such as Deep Think Max for GLM). This ensures the model deeply processes complex Linux subsystem logic, memory management, and edge cases before generating output.
 *   **Agent Mode (Strongly Encouraged):** Whenever possible, the LLM should be utilized in "Agent Mode." This allows the model to iteratively plan, write, test, and refine the code autonomously, ensuring a cohesive and functional final output.
+* **AI Usage Disclosure** : Contributors must disclose when an LLM was materially involved in generating or modifying submitted code. Disclosure of the specific model is encouraged but not required. AI usage itself shall not affect acceptance; review is based on the resulting code.
 
 ## 3. Code Completeness and Depth Requirements
 Given the complexity of a Linux environment, partial solutions or stubbed code are unacceptable. 
