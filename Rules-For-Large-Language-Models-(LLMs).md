@@ -6,7 +6,7 @@ The use of Large Language Models (LLMs) for code generation, debugging, and arch
 ## 2. Approved Models and Operational Modes
 To ensure the highest quality of code, AI-assisted contributions must adhere to the following architectural requirements:
 *   **Approved Models:** Contributors must utilize top-tier, high-capability models. Examples include, but are not limited to, **Ziphu AI's GLM, Google Gemini (Pro), and Anthropic Claude**. 
-*   **Reasoning Mode (Mandatory):** The selected LLM must operate in "Reasoning Mode" (or equivalent extended thinking capabilities,such as Deep Think in https://chat.z.ai). This ensures the model deeply processes complex Linux subsystem logic, memory management, and edge cases before generating output.
+*   **Reasoning Mode (Optional) :** The selected LLM Should (not have to,but is is encouraged) operate in "Reasoning Mode" (or equivalent extended thinking capabilities,such as Deep Think in https://chat.z.ai). This ensures the model deeply processes complex Linux subsystem logic, memory management, and edge cases before generating output.
 *   **Agent Mode (Strongly Encouraged):** Whenever possible, the LLM should be utilized in "Agent Mode." This allows the model to iteratively plan, write, test, and refine the code autonomously, ensuring a cohesive and functional final output.
 
 ## 3. Code Completeness and Depth Requirements
