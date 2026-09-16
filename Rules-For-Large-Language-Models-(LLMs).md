@@ -19,5 +19,4 @@ While LLMs are permitted, their output is bound by the same strict rules as huma
 *   **Security and Compliance:** All AI-generated code must strictly comply with Arvor Linux security policies. The LLM must be prompted to avoid common vulnerabilities (e.g., buffer overflows, insecure file permissions, race conditions).
 
 ## 5. Anonymity and the Review Process
-*   **Non-Disclosure:** Contributors are not required to disclose which specific LLM was used to generate the code. 
 *   **Meritocratic Review:** Disclosing or hiding the use of an LLM will not qualify or disqualify a submission. All pull requests—whether written entirely by a human, entirely by an LLM, or a hybrid approach—will pass through the exact same rigorous, uncompromising code review process. The ultimate metric for acceptance is the code's quality, performance, and adherence to Arvor Linux standards, regardless of its author.
