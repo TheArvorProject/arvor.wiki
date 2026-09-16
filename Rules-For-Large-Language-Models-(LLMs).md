@@ -1,12 +1,13 @@
+# Arvor Linux: Policy on the Use of Large Language Models (LLMs)
+
 ## 1. General Permission and Scope
 The use of Large Language Models (LLMs) for code generation, debugging, and architectural planning within the Arvor Linux project is strictly permitted. We recognize the value of AI-assisted development in accelerating complex system-level programming. However, this permission is subject to specific technical restrictions to maintain the integrity and security of the distribution.
 
 ## 2. Approved Models and Operational Modes
 To ensure the highest quality of code, AI-assisted contributions must adhere to the following architectural requirements:
-*   **Approved Models:** Contributors must utilize top-tier, high-capability models. Examples include, but are not limited to, **GLM (5.2 or 5.3), Google Gemini 3.1 Pro, and Anthropic Claude Opus 4.8.**. 
-*   **Reasoning Mode (Mandatory):** The selected LLM must operate in "Reasoning Mode" (or equivalent extended thinking capabilities such as Deep Think Max for GLM). This ensures the model deeply processes complex Linux subsystem logic, memory management, and edge cases before generating output.
+*   **Approved Models:** Contributors must utilize top-tier, high-capability models. Examples include, but are not limited to, **Ziphu AI's GLM, Google Gemini (Pro), and Anthropic Claude**. 
+*   **Reasoning Mode (Mandatory):** The selected LLM must operate in "Reasoning Mode" (or equivalent extended thinking capabilities,such as Deep Think in https://chat.z.ai). This ensures the model deeply processes complex Linux subsystem logic, memory management, and edge cases before generating output.
 *   **Agent Mode (Strongly Encouraged):** Whenever possible, the LLM should be utilized in "Agent Mode." This allows the model to iteratively plan, write, test, and refine the code autonomously, ensuring a cohesive and functional final output.
-* **AI Usage Disclosure** : Contributors must disclose when an LLM was materially involved in generating or modifying submitted code. Disclosure of the specific model is encouraged but not required. AI usage itself shall not affect acceptance; review is based on the resulting code.
 
 ## 3. Code Completeness and Depth Requirements
 Given the complexity of a Linux environment, partial solutions or stubbed code are unacceptable. 
@@ -18,6 +19,5 @@ While LLMs are permitted, their output is bound by the same strict rules as huma
 *   **Accountability:** The contributor assumes full responsibility for the AI-generated code. Hallucinated APIs, non-existent libraries, or broken logic will result in immediate rejection.
 *   **Security and Compliance:** All AI-generated code must strictly comply with Arvor Linux security policies. The LLM must be prompted to avoid common vulnerabilities (e.g., buffer overflows, insecure file permissions, race conditions).
 
-## 5. Anonymity and the Review Process
-* **Neutral Review:** Disclosure of AI usage shall not, by itself, qualify or disqualify a submission. All pull requests—whether written entirely by a human, entirely by an LLM, or through a hybrid approach—will undergo the same rigorous code review process.
-* **Accountability:** The contributor remains fully responsible for the submitted code, regardless of whether it was produced manually, with AI assistance, or primarily by an LLM. The ultimate criteria for acceptance are code quality, correctness, security, performance, maintainability, and adherence to Arvor Linux standards.
+## 5. Anonymity and the Review Process 
+*   **Meritocratic Review:** Disclosing the use of an LLM will not qualify or disqualify a submission. All pull requests—whether written entirely by a human, entirely by an LLM, or a hybrid approach—will pass through the exact same rigorous, uncompromising code review process. The ultimate metric for acceptance is the code's quality, performance, and adherence to Arvor Linux standards, regardless of its author.
