@@ -5,7 +5,7 @@ The use of Large Language Models (LLMs) for code generation, debugging, and arch
 
 ## 2. Approved Models and Operational Modes
 To ensure the highest quality of code, AI-assisted contributions must adhere to the following architectural requirements:
-*   **Approved Models:** Contributors must utilize top-tier, high-capability models. Examples include, but are not limited to, **Ziphu AI's GLM, Google Gemini (Pro), and Anthropic Claude**. 
+*   **Approved Models:** Contributors must utilize top-tier, high-capability models. Examples include, but are not limited to, **Zhipu AI's GLM, Google Gemini (Pro), and Anthropic Claude**. 
 *   **Reasoning Mode (Optional) :** The selected LLM Should (not have to,but is is encouraged) operate in "Reasoning Mode" (or equivalent extended thinking capabilities,such as Deep Think in https://chat.z.ai). This ensures the model deeply processes complex Linux subsystem logic, memory management, and edge cases before generating output.
 *   **Agent Mode (Strongly Encouraged):** Whenever possible, the LLM should be utilized in "Agent Mode." This allows the model to iteratively plan, write, test, and refine the code autonomously, ensuring a cohesive and functional final output.
 
@@ -20,4 +20,4 @@ While LLMs are permitted, their output is bound by the same strict rules as huma
 *   **Security and Compliance:** All AI-generated code must strictly comply with Arvor Linux security policies. The LLM must be prompted to avoid common vulnerabilities (e.g., buffer overflows, insecure file permissions, race conditions).
 
 ## 5. Anonymity and the Review Process 
-*   **Meritocratic Review:** Disclosing the use of an LLM will not qualify or disqualify a submission. All pull requests—whether written entirely by a human, entirely by an LLM, or a hybrid approach—will pass through the exact same rigorous, uncompromising code review process. The ultimate metric for acceptance is the code's quality, performance, and adherence to Arvor Linux standards, regardless of its author.
+*   **Meritocratic Review:** Disclosing the use of an LLM will not qualify or disqualify a submission. All pull requests—whether written entirely by a human, entirely by an LLM, or a hybrid approach—will pass through the exact same rigorous, uncompromising code review process. The ultimate metric for acceptance is the code's quality, correctness, security, performance, maintainability and adherence to Arvor Linux standards, regardless of its author.
