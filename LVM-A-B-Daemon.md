@@ -1,6 +1,6 @@
 # Warning from Arvor Wiki : **This tool was developed for Arvor Linux and is no longer in use. Any information provided here is outdated.**
 
-LVMABD (Logical Volume Manager A/B Daemon) is a system utility designed to manage automated A/B system recovery using Logical Volume Manager (LVM) snapshots. It was originally developed as the A/B implementation for Arvor Linux, prior to its removal in version 7. Unlike typical A/B update schemes that rely on immutable file systems, LVMABD was implemented in Arvor Linux despite the operating system being a mutable (non-immutable) distribution.
+LVMABD (Logical Volume Manager A/B Daemon) was a system utility designed to manage automated A/B system recovery using Logical Volume Manager (LVM) snapshots. It was originally developed as the A/B implementation for Arvor Linux, prior to its removal in version 7. Unlike typical A/B update schemes that rely on immutable file systems, LVMABD was implemented in Arvor Linux despite the operating system being a mutable (non-immutable) distribution.
 
 Mechanism of Operation
 The daemon operates by creating automated LVM snapshots to serve as seamless fallback points. Its operational workflow is structured as follows:
