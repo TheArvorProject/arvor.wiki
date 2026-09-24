@@ -27,7 +27,7 @@ The CLI provides a modernized user experience compared to traditional APT fronte
 * **Pagination:** The `search` command supports pagination via the `-p` flag, allowing users to navigate large lists of search results.
 
 ### Commands and Options
-`weld` supports standard package management commands, including `install`, `remove`, `purge`, `upgrade`, `dist-upgrade`, `search`, `sync`, `clean`, and `autoclean`. Additionally, it introduces query and maintenance commands such as `info`, `why`, `depends`, `list`, `stats`, `history`, and `rollback`.
+`weld` supports standard package management commands, including `install`, `remove`, `purge`, `upgrade`, `dist-upgrade`, `search`, `sync`, `clean`, and `autoclean`. Additionally, it introduces query and maintenance commands such as `info`, `why`, `depends`, `list`, and `rollback`.
 
 Notable command-line options include:
 * `--apply-host`: Skips the chroot sandbox verification and applies changes directly to the host system.
