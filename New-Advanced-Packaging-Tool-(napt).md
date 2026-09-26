@@ -1,3 +1,5 @@
+# Warning from Arvor Wiki : **This tool was developed for Arvor Linux and is no longer in use. Any information provided here is outdated.**
+
 **napt** (New Advanced Packaging Tool) was the default high-level package manager for Arvor Linux and Armvor Linux. Written in C++ and built upon the `libapt` library, it was designed to provide a simplified command syntax compared to its predecessor, `apt-nf-tree` and was replaced by Weld.
 
 Unlike other system utilities that share a unified codebase across both distributions, `napt` implemented distinct operational behaviors depending on the target architecture, specifically tailoring its execution for `arm64` environments.
