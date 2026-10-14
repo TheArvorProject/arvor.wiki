@@ -41,14 +41,26 @@ Mutable Atomicism contributes to the ongoing discourse surrounding Linux distrib
 
 # Left Mutable Atomicism 
 
-<img width="340" height="190" alt="659" src="https://github.com/user-attachments/assets/83b85fe2-61c3-4f44-8f0b-af4008388c2f" />
+<img width="350" height="200" alt="Left Mutable Atomicism" src="https://github.com/user-attachments/assets/83b85fe2-61c3-4f44-8f0b-af4008388c2f" />
 
 
-In Left Mutable Atomicism, atomicity must decide for the user, so there are no errors due to user actions. Here, the root of the operating system should be read and write, and no part of the system should be immutable.
+**In Left Mutable Atomicism, atomicity must decide for the user, so there are no errors due to user actions. Here, the root of the operating system should be read and write, and no part of the system should be immutable.**
 
-# Right Mutable Atomicism 
+# Right-Wing Mutable Atomicism 
 
-<img width="340" height="190" alt="658" src="https://github.com/user-attachments/assets/4f066a3a-1599-43be-afee-4a13e035cd40" />
+<img width="350" height="200" alt="Right-Wing Mutable Atomicism" src="https://github.com/user-attachments/assets/4f066a3a-1599-43be-afee-4a13e035cd40" />
 
+**In Right-Wing Mutable Atomicism, the user must decide on atomicity,User errors are not seen as a problem because of the Rollback system, and sensitive parts like /boot can be immutable, but, just like on the Left, the mutability of / should be non-negotiable.**
 
-In Right-Wing Mutable Atomicism, the user must decide on atomicity,User errors are not seen as a problem because of the Rollback system, and sensitive parts like /boot can be immutable, but, just like on the Left, the mutability of / should be non-negotiable. 
+# Pragmatic Mutable Atomicism
+
+<img width="350" height="200" alt="Pragmatic Mutable Atomicism" src="https://github.com/user-attachments/assets/c8a9533d-38c9-4c3b-9363-d21b39258526" />
+
+**In Pragmatic Mutable Atomicism, anything that works and aligns with Mutable Atomicity should be used to ensure long-term maintenance. Here, atomicity doesn't necessarily have to decide for the user, nor does the user have to decide for it, but the most efficient and sustainable path in the long term should be prioritized.**
+
+# Pragmatic Left-Wing Mutable Atomicism 
+
+<img width="350" height="200" alt="Pragmatic-Left Mutable Atomicism" src="https://github.com/user-attachments/assets/73aa7e05-4957-4cb4-8be0-68d14ca83893" />
+
+**In Pragmatic Left-wing Mutable Atomicism, just like in Pragmatic Mutable Atomicism, anything that conforms to Mutable Atomicity should be used for greater long-term stability and maintainability. However, just like on the left, atomicity should decide for the user, but just like on the right, sensitive parts like /boot can be immutable.**
+
