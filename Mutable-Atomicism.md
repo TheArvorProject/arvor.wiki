@@ -1,8 +1,4 @@
-<img width="640" height="360" alt="Mutable Atomicism Flag" src="https://github.com/user-attachments/assets/bfdb806f-3246-41fc-8167-f4aae9280807" />
-
-# Mutable Atomicism
-
-Mutable Atomicism is a Linux distribution design philosophy formalized by Zeon, a developer affiliated with the NextFerret organization, in the year 2026. The philosophy proposes a hybrid approach to system architecture, positing that atomic updates and transactional integrity do not inherently require an immutable root file system or the reliance on Open Container Initiative (OCI) image formats. Instead, it advocates for the coexistence of a fully mutable root environment with robust, snapshot-based atomic operations. 
+Mutable Atomicism is a Linux distribution design philosophy formalized by Zeon (Hludwig), a developer affiliated with the NextFerret organization, in the year 2026. The philosophy proposes a hybrid approach to system architecture, positing that atomic updates and transactional integrity do not inherently require an immutable root file system or the reliance on Open Container Initiative (OCI) image formats. Instead, it advocates for the coexistence of a fully mutable root environment with robust, snapshot-based atomic operations. 
 
 # Historical Context
 
@@ -40,3 +36,19 @@ Within the Arvor Linux architecture, Weld and NSM operate as complementary, deco
 ## Reception and Significance
 
 Mutable Atomicism contributes to the ongoing discourse surrounding Linux distribution design by offering a pragmatic middle ground between conventional mutable systems and modern immutable infrastructures. Proponents of the philosophy emphasize the retention of traditional administrative workflows and the avoidance of containerized overhead. Conversely, critics often point out the reliance on specific storage technologies, such as logical volume management, which may limit the philosophy's applicability across diverse hardware configurations. As a formalized concept originating in 2026, its long-term impact on the wider Linux ecosystem remains a subject of continuous evaluation.
+
+# Wings of Mutable Atomicism
+
+# Left Mutable Atomicism 
+
+<img width="340" height="190" alt="659" src="https://github.com/user-attachments/assets/83b85fe2-61c3-4f44-8f0b-af4008388c2f" />
+
+
+In Left Mutable Atomicism, atomicity must decide by the user, so there are no errors due to user actions. Here, the root of the operating system should be read and write, and no part of the system should be immutable.
+
+# Right Mutable Atomicism 
+
+<img width="340" height="190" alt="658" src="https://github.com/user-attachments/assets/4f066a3a-1599-43be-afee-4a13e035cd40" />
+
+
+In Right-Wing Mutable Atomicism, the user must decide on atomicity,User errors are not seen as a problem because of the Rollback system, and sensitive parts like /boot can be immutable, but, just like on the Left, the mutability of / should be non-negotiable. 
