@@ -44,7 +44,7 @@ Mutable Atomicism contributes to the ongoing discourse surrounding Linux distrib
 <img width="340" height="190" alt="659" src="https://github.com/user-attachments/assets/83b85fe2-61c3-4f44-8f0b-af4008388c2f" />
 
 
-In Left Mutable Atomicism, atomicity must decide for the user , so there are no errors due to user actions. Here, the root of the operating system should be read and write, and no part of the system should be immutable.
+In Left Mutable Atomicism, atomicity must decide for the user, so there are no errors due to user actions. Here, the root of the operating system should be read and write, and no part of the system should be immutable.
 
 # Right Mutable Atomicism 
 
