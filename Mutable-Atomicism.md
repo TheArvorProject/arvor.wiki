@@ -33,10 +33,6 @@ NSM, which stands for NextFerret Snapshot Manager, is the snapshot management su
 
 Within the Arvor Linux architecture, Weld and NSM operate as complementary, decoupled layers. Weld exists as the package resolution and user-facing interface, while NSM exists as the storage and state management foundation. Together, they form a cohesive realization of the Mutable Atomicist philosophy, ensuring that the system maintains traditional Linux flexibility while providing modern, atomic reliability guarantees.
 
-## Reception and Significance
-
-Mutable Atomicism contributes to the ongoing discourse surrounding Linux distribution design by offering a pragmatic middle ground between conventional mutable systems and modern immutable infrastructures. Proponents of the philosophy emphasize the retention of traditional administrative workflows and the avoidance of containerized overhead. Conversely, critics often point out the reliance on specific storage technologies, such as logical volume management, which may limit the philosophy's applicability across diverse hardware configurations. As a formalized concept originating in 2026, its long-term impact on the wider Linux ecosystem remains a subject of continuous evaluation.
-
 # Wings of Mutable Atomicism
 
 # Left Mutable Atomicism 
