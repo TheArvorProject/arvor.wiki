@@ -1,0 +1,5 @@
+'''Neoatomism, Mutable Atomism, or Classical Atomism is the current philosophy of Arvor Linux.'''
+
+=== What Neoatomism believes? ===
+
+Unlike an immutable distribution, Neoatomism believes that you can have atomicity by default and should be adopted alongside Mutability. Basically, instead of needing to set your root logical partition or volume to Read-Only to achieve Atomicity, you Can achieve atomicity by Transacional updates, Snapshots and A/B.
