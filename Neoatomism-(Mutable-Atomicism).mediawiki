@@ -1,4 +1,4 @@
-'''Neoatomism, Mutable Atomism, or Classical Atomism is the current philosophy of Arvor Linux.'''
+'''Neoatomism or Mutable Atomism is the current philosophy of Arvor Linux.'''
 
 === What Neoatomism believes? ===
 
